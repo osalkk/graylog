@@ -63,7 +63,7 @@
     "buffer": "^6.0.3",
     "chroma-js": "^3.2.0",
     "classnames": "^2.2.0",
-    "core-js": "3.49.0",
+    "core-js": "3.51.0",
     "cronstrue": "^3.14.0",
     "dompurify": "^3.0.0",
     "embla-carousel-react": "^8.6.0",
